@@ -34,3 +34,5 @@ Python · Pandas · NumPy · Matplotlib · Seaborn · Streamlit · psutil · pyt
 ## Contato
 
 E-mail: [fefeamb@gmail.com](mailto:fefeamb@gmail.com)
+
+LinkedIn: [Felipe Ambrosio](https://www.linkedin.com/in/felipe-ambrosio-42724a392/)
