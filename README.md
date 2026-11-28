@@ -1,6 +1,6 @@
 # Felipe Ambrosio
 
-Estudante de Inteligência Artificial e Machine Learning, com previsão de conclusão em julho de 2027. Estou construindo uma base em programação e análise de dados e busco minha primeira oportunidade de estágio em Dados, Analytics ou Inteligência Artificial.
+Estudante de Inteligência Artificial e Machine Learning, Estou construindo uma base em programação e análise de dados e busco minha primeira oportunidade de estágio em Dados, Analytics ou Inteligência Artificial.
 
 Utilizo este perfil para documentar minha evolução por meio de projetos práticos. Meu objetivo é compreender os fundamentos, desenvolver soluções organizadas e aprender a explicar as decisões tomadas durante o desenvolvimento.
 
