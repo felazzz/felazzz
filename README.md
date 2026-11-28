@@ -1,6 +1,6 @@
 # Felipe Ambrosio
 
-Estudante de Inteligência Artificial e Machine Learning, Estou construindo uma base em programação e análise de dados e busco minha primeira oportunidade de estágio em Dados, Analytics ou Inteligência Artificial.
+Estou construindo uma base em programação e análise de dados e busco minha primeira oportunidade profissional em Dados, Analytics ou Inteligência Artificial.
 
 Utilizo este perfil para documentar minha evolução por meio de projetos práticos. Meu objetivo é compreender os fundamentos, desenvolver soluções organizadas e aprender a explicar as decisões tomadas durante o desenvolvimento.
 
@@ -14,7 +14,7 @@ Atualmente, concentro meus estudos em Python e no trabalho com dados:
 - **Aplicações e automação:** desenvolvimento de interfaces com Streamlit e uso de bibliotecas Python para resolver problemas práticos.
 - **Boas práticas:** organização de projetos, validação de entradas, testes e documentação com Git e GitHub.
 
-Também pretendo ampliar meus estudos para **outras linguagens de programação**, explorando suas aplicações em desenvolvimento, dados e inteligência artificial à medida que avanço na formação.
+Também pretendo ampliar meus estudos para **outras linguagens de programação**, explorando suas aplicações em desenvolvimento, dados e inteligência artificial ao longo dos meus estudos.
 
 ## Projetos
 
